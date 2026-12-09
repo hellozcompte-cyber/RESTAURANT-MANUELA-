@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Sécurité : n'autorise que les ressources du site et Google Fonts -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Manuela — Restaurant</title>
+  <meta name="description" content="Restaurant Manuela : cuisine ivoirienne authentique, attiéké, alloco, garba et kedjenou. Réservez votre table en ligne.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Écran de chargement -->
+  <div class="loader" id="loader">
+    <span class="loader-logo">Manuela</span>
+    <div class="loader-kente"></div>
+  </div>
+
+  <!-- En-tête / navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+        <li><a href="#apropos" class="nav-link">À propos</a></li>
+        <li><a href="#experience" class="nav-link">Expérience</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#avis" class="nav-link">Avis</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#reservation" class="btn btn-small">Réserver</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Accueil -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content container">
+      <p class="hero-subtitle reveal"><span class="ornament">◆</span> Akwaba chez <span class="ornament">◆</span></p>
+      <h1 class="hero-title reveal">Manuela</h1>
+      <p class="hero-text reveal">Le vrai goût de la Côte d'Ivoire : attiéké, alloco, garba, kedjenou et poisson braisé,<br>préparés comme au pays et servis avec le sourire.</p>
+      <div class="hero-buttons reveal">
+        <a href="#menu" class="btn">Découvrir le menu</a>
+        <a href="#reservation" class="btn btn-outline">Réserver une table</a>
+      </div>
+    </div>
+    <a href="#apropos" class="scroll-down" aria-label="Défiler vers le bas"><span></span></a>
+  </section>
+
+  <!-- À propos -->
+  <section class="section about" id="apropos">
+    <div class="container about-grid">
+      <div class="about-images reveal-left">
+        <img src="images/salle-africaine.jpg" alt="Salle au décor africain" loading="lazy">
+      </div>
+      <div class="about-text reveal-right">
+        <p class="section-tag">Notre histoire</p>
+        <p class="about-lead">Bienvenue chez Manuela, une invitation au voyage au cœur de la Côte d'Ivoire. Ici, chaque plat raconte une histoire, chaque saveur révèle un héritage et chaque accueil est une célébration du partage.</p>
+        <p>Nous vous invitons à découvrir une cuisine généreuse, inspirée de la richesse des traditions ivoiriennes et de la diversité de ses cultures.</p>
+        <blockquote class="about-quote">En Côte d'Ivoire, notre cuisine est un véritable carrefour de cultures. Chaque région, chaque peuple et chaque tradition apporte sa touche, ses saveurs et son savoir-faire. C'est cette richesse que nous souhaitons partager avec vous.</blockquote>
+        <div class="stats">
+          <div class="stat"><span class="counter" data-target="100">0</span><small>% recettes ivoiriennes</small></div>
+          <div class="stat"><span class="counter" data-target="22">0</span><small>spécialités du pays</small></div>
+          <div class="stat"><span class="counter" data-target="100">0</span><small>% fait maison</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bienvenue en terre ivoirienne : l'expérience culturelle -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Bienvenue en terre ivoirienne</p>
+        <p class="experience-intro">Chez Manuela, l'expérience commence dès votre arrivée. Laissez-vous accueillir par nos traditions, nos sourires et nos petites attentions. Nous vous proposons de découvrir les accessoires traditionnels ivoiriens, symboles de partage et de convivialité. Le temps d'un repas, laissez-vous transporter au cœur de la Côte d'Ivoire, là où l'hospitalité est un art et où chaque rencontre est une fête.</p>
+      </div>
+
+      <div class="experience-mosaic">
+        <figure class="exp-photo exp-main reveal">
+          <img src="images/culture/colliers-perles.jpg" alt="Colliers de perles traditionnels portés sur un pagne" loading="lazy">
+          <figcaption>Colliers &amp; chaînes</figcaption>
+        </figure>
+        <figure class="exp-photo exp-wide reveal">
+          <img src="images/culture/bracelets-perles.jpg" alt="Bracelets en perles de verre ouest-africaines" loading="lazy">
+          <figcaption>Bracelets traditionnels</figcaption>
+        </figure>
+        <figure class="exp-photo reveal">
+          <img src="images/culture/pagne-wax.jpg" alt="Détail d'un pagne wax aux motifs colorés" loading="lazy">
+          <figcaption>Pagnes</figcaption>
+        </figure>
+        <figure class="exp-photo reveal">
+          <img src="images/culture/bracelets-portes.jpg" alt="Mains parées de bracelets en perles sur un tissu traditionnel" loading="lazy">
+          <figcaption>Bijoux artisanaux</figcaption>
+        </figure>
+      </div>
+
+      <div class="ritual">
+        <div class="ritual-step reveal">
+          <span class="ritual-num">01</span>
+          <h3>Un accueil chaleureux</h3>
+          <p>Dès que vous franchissez notre porte, notre équipe vous reçoit avec le sourire, comme on reçoit un invité d'honneur en Côte d'Ivoire.</p>
+        </div>
+        <div class="ritual-step reveal">
+          <span class="ritual-num">02</span>
+          <h3>Votre parure de bienvenue</h3>
+          <p>Nous vous proposons de porter des bracelets, des chaînes, des colliers et des bijoux inspirés de l'artisanat et des traditions ivoiriennes.</p>
+        </div>
+        <div class="ritual-step reveal">
+          <span class="ritual-num">03</span>
+          <h3>Un voyage à table</h3>
+          <p>Ainsi parés, découvrez une part de notre patrimoine dans une ambiance conviviale, chaleureuse et authentique.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">La carte</p>
+      </div>
+
+      <nav class="menu-nav" aria-label="Rubriques de la carte">
+        <a class="menu-chip active" href="#carte-sauces">Nos sauces</a>
+        <a class="menu-chip" href="#carte-selections">Nos sélections pour vous</a>
+        <a class="menu-chip" href="#carte-grillades">Nos grillades à la braise</a>
+        <a class="menu-chip" href="#carte-decouverte">Découverte</a>
+        <a class="menu-chip" href="#carte-desserts">Nos desserts</a>
+        <a class="menu-chip" href="#carte-boissons">Boissons sans alcool</a>
+        <a class="menu-chip" href="#carte-accompagnements">Nos accompagnements</a>
+      </nav>
+
+      <div class="menu-section" id="carte-sauces">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Nos sauces</h3>
+        </div>
+        <div class="menu-grid dish-grid">
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/foutou-sauce-graine.jpg" alt="Foutou sauce graine" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Foutou sauce graine</h4>
+              <button class="fav" type="button" aria-label="Ajouter Foutou sauce graine aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">16 €</span></div>
+            <p class="dish-desc">Foutou banane, sauce graine de palme, viande, poisson fumé, escargots et crabe</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/foutou-sauce-claire.jpg" alt="Foutou sauce claire" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Foutou sauce claire</h4>
+              <button class="fav" type="button" aria-label="Ajouter Foutou sauce claire aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">15 €</span></div>
+            <p class="dish-desc">Foutou banane et sauce claire, un bouillon léger et parfumé au poisson, gombos et aubergines</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/foutou-sauce-djoumble.jpg" alt="Foutou sauce djoumblé" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Foutou sauce djoumblé</h4>
+              <button class="fav" type="button" aria-label="Ajouter Foutou sauce djoumblé aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">15 €</span></div>
+            <p class="dish-desc">Foutou banane et sauce djoumblé, préparée au gombo séché, avec viande et poisson fumé</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/placali-sauce-kope.jpg" alt="Placali sauce kopè" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Placali sauce kopè</h4>
+              <button class="fav" type="button" aria-label="Ajouter Placali sauce kopè aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">15 €</span></div>
+            <p class="dish-desc">Sauce gombo, poisson fumé, tripes de bœuf, crabe et langue de bœuf</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/mafe.jpg" alt="Mafé" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Mafé</h4>
+              <button class="fav" type="button" aria-label="Ajouter Mafé aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">13 €</span></div>
+            <p class="dish-desc">Sauce onctueuse à la pâte d'arachide et au poulet africain, servie avec riz ou foutou</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/riz-sauce-tomate.jpg" alt="Riz sauce tomate" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Riz sauce tomate</h4>
+              <button class="fav" type="button" aria-label="Ajouter Riz sauce tomate aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">10 €</span></div>
+            <p class="dish-desc">Riz blanc parfumé et sauce tomate mijotée maison</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/kedjenou.jpg" alt="Kedjenou de poulet" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Kedjenou de poulet</h4>
+              <button class="fav" type="button" aria-label="Ajouter Kedjenou de poulet aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">15 €</span></div>
+            <p class="dish-desc">Poulet mijoté à l'étouffée dans son canari avec légumes, servi avec attiéké ou riz</p>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="menu-section" id="carte-selections">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Nos sélections pour vous</h3>
+        </div>
+        <div class="menu-grid dish-grid">
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/garba.jpg" alt="Garba" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Garba</h4>
+              <button class="fav" type="button" aria-label="Ajouter Garba aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">10 €</span></div>
+            <p class="dish-desc">Attiéké, thon frit, oignons, tomates et piment, le classique d'Abidjan</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <!-- PRIX À RENSEIGNER : écrivez le prix dans la ligne dish-meta ci-dessous, comme ceci : <span class="dish-price">14 €</span> -->
+          <div class="dish-media"><img src="images/plats/apf.jpg" alt="APF – Attiéké Poisson Fumé" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>APF – Attiéké Poisson Fumé</h4>
+              <button class="fav" type="button" aria-label="Ajouter APF – Attiéké Poisson Fumé aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"></div>
+            <p class="dish-desc">Un délicieux maquereau fumé ou chacha fumé, accompagné d'attiéké et de crudités. Une assiette généreuse aux saveurs authentiques de Côte d'Ivoire.</p>
+            <div class="dish-tags"><span class="dish-tag">Au choix : maquereau fumé ou chacha fumé</span></div>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/claclo.jpg" alt="Claclo" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Claclo</h4>
+              <button class="fav" type="button" aria-label="Ajouter Claclo aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">5 €</span></div>
+            <p class="dish-desc">Petits beignets de banane bien mûre frits à l'huile rouge (huile de palme), croustillants et fondants</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <!-- PRIX À RENSEIGNER : écrivez le prix dans la ligne dish-meta ci-dessous, comme ceci : <span class="dish-price">7 €</span> -->
+          <div class="dish-media"><img src="images/plats/salade-verte.jpg" alt="Salade verte du pays" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Salade verte du pays</h4>
+              <button class="fav" type="button" aria-label="Ajouter Salade verte du pays aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"></div>
+            <p class="dish-desc">Une salade fraîche et colorée composée de laitue, œuf, oignons, tomates et concombres, accompagnée de notre sauce vinaigrette.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="menu-section" id="carte-grillades">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Nos grillades à la braise</h3>
+        </div>
+        <div class="menu-grid dish-grid">
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/attieke-poisson-braise.jpg" alt="Attiéké poisson braisé" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Attiéké poisson braisé</h4>
+              <button class="fav" type="button" aria-label="Ajouter Attiéké poisson braisé aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">16 €</span></div>
+            <p class="dish-desc">Carpe ou capitaine braisé, attiéké, crudités et sauce piment</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/poulet-braise.jpg" alt="Poulet braisé" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Poulet braisé</h4>
+              <button class="fav" type="button" aria-label="Ajouter Poulet braisé aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">14 €</span></div>
+            <p class="dish-desc">Poulet mariné et braisé, alloco ou attiéké, sauce pimentée maison</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/choukouya.jpg" alt="Choukouya" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Choukouya</h4>
+              <button class="fav" type="button" aria-label="Ajouter Choukouya aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">9 €</span></div>
+            <p class="dish-desc">Mouton grillé au feu de bois, oignons, piment et épices du nord</p>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="menu-section" id="carte-decouverte">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Découverte</h3>
+        </div>
+        <div class="menu-grid dish-grid">
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/tchep.jpg" alt="Tchep" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Tchep</h4>
+              <button class="fav" type="button" aria-label="Ajouter Tchep aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">18 €</span></div>
+            <p class="dish-desc">Riz tchep mijoté aux légumes, servi avec du poulet ou du poisson</p>
+            <div class="dish-tags"><span class="dish-tag">Au choix : poulet ou poisson</span></div>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="menu-section" id="carte-desserts">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Nos desserts</h3>
+        </div>
+        <div class="menu-grid dish-grid">
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/degue.jpg" alt="Dêguê" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Dêguê</h4>
+              <button class="fav" type="button" aria-label="Ajouter Dêguê aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">5 €</span></div>
+            <p class="dish-desc">Couscous de mil au lait caillé sucré, bien frais</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/gbofloto.jpg" alt="Gbofloto" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Gbofloto</h4>
+              <button class="fav" type="button" aria-label="Ajouter Gbofloto aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Beignets sucrés moelleux, comme au marché</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/salade-fruits.jpg" alt="Salade de fruits du pays" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Salade de fruits du pays</h4>
+              <button class="fav" type="button" aria-label="Ajouter Salade de fruits du pays aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">6 €</span></div>
+            <p class="dish-desc">Mangue, ananas, papaye et fruit de la passion</p>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="menu-section" id="carte-boissons">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Boissons sans alcool</h3>
+        </div>
+        <div class="menu-grid dish-grid">
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/bissap.jpg" alt="Bissap" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Bissap</h4>
+              <button class="fav" type="button" aria-label="Ajouter Bissap aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Jus de fleurs d'hibiscus, menthe, fait maison</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/gnamankoudji.jpg" alt="Gnamankoudji" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Gnamankoudji</h4>
+              <button class="fav" type="button" aria-label="Ajouter Gnamankoudji aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Jus de gingembre frais, citron et ananas - ça pique !</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/tomi.jpg" alt="Tomi" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Tomi</h4>
+              <button class="fav" type="button" aria-label="Ajouter Tomi aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Jus de tamarin sucré et rafraîchissant</p>
+          </div>
+        </article>
+<article class="dish-card">
+          <div class="dish-media"><img src="images/plats/mougoudji.jpg" alt="Mougoudji" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Mougoudji</h4>
+              <button class="fav" type="button" aria-label="Ajouter Mougoudji aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Jus de maïs, gingembre et lait</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/coca-cola.jpg" alt="Coca-Cola" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Coca-Cola</h4>
+              <button class="fav" type="button" aria-label="Ajouter Coca-Cola aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">3 €</span></div>
+            <p class="dish-desc">Servie bien fraîche</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/fanta.jpg" alt="Fanta" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Fanta</h4>
+              <button class="fav" type="button" aria-label="Ajouter Fanta aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">3 €</span></div>
+            <p class="dish-desc">Servie bien fraîche</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media dish-media--product"><img src="images/plats/malta-guinness.jpg" alt="Malta Guinness" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Malta Guinness</h4>
+              <button class="fav" type="button" aria-label="Ajouter Malta Guinness aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">3 €</span></div>
+            <p class="dish-desc">Servie bien fraîche</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/orangina.jpg" alt="Orangina" loading="lazy" class="pos-orangina"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Orangina</h4>
+              <button class="fav" type="button" aria-label="Ajouter Orangina aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">3 €</span></div>
+            <p class="dish-desc">Servie bien fraîche</p>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="menu-section" id="carte-accompagnements">
+        <div class="menu-section-head reveal">
+          <h3 class="menu-section-title">Nos accompagnements</h3>
+          <p class="menu-section-note">Tous nos accompagnements : 4 €</p>
+        </div>
+        <div class="menu-grid dish-grid">
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/riz.jpg" alt="Riz" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Riz</h4>
+              <button class="fav" type="button" aria-label="Ajouter Riz aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Riz blanc parfumé</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/attieke.jpg" alt="Attiéké" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Attiéké</h4>
+              <button class="fav" type="button" aria-label="Ajouter Attiéké aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Semoule de manioc, le grand classique ivoirien</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/frites.jpg" alt="Frites" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Frites</h4>
+              <button class="fav" type="button" aria-label="Ajouter Frites aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Frites dorées et croustillantes</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-media"><img src="images/plats/alloco.jpg" alt="Alloco" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h4>Alloco</h4>
+              <button class="fav" type="button" aria-label="Ajouter Alloco aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.8 4.5 6.6 4.5c2.2 0 3.6 1.2 4.4 2.4.8-1.2 2.2-2.4 4.4-2.4 3.8 0 5.7 4.1 4.2 7.4C19.5 16.4 12 21 12 21z"/></svg></button>
+            </div>
+            <div class="dish-meta"><span class="dish-price">4 €</span></div>
+            <p class="dish-desc">Banane plantain mûre frite</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Image précédente">&#10094;</button>
+    <img src="" alt="" id="lightboxImg">
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Image suivante">&#10095;</button>
+  </div>
+
+  <!-- Avis -->
+  <section class="section testimonials" id="avis">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Ils nous aiment</p>
+      </div>
+      <div class="slider reveal" id="slider">
+        <div class="slides" id="slides">
+          <blockquote class="slide">
+            <p>« Le garba est exactement comme à Abidjan ! L'accueil est chaleureux, on se croirait au pays. »</p>
+            <div class="stars">★★★★★</div>
+            <cite>Sophie L.</cite>
+          </blockquote>
+          <blockquote class="slide">
+            <p>« Le kedjenou est une merveille et l'alloco bien doré. Le bissap maison, je recommande ! »</p>
+            <div class="stars">★★★★★</div>
+            <cite>Karim B.</cite>
+          </blockquote>
+          <blockquote class="slide">
+            <p>« Le poisson braisé avec l'attiéké, c'est un vrai régal. Portions généreuses, on reviendra en famille. »</p>
+            <div class="stars">★★★★★</div>
+            <cite>Julie M.</cite>
+          </blockquote>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Réservation -->
+  <section class="section reservation" id="reservation">
+    <div class="container reservation-grid">
+      <div class="reservation-text reveal-left">
+        <p class="section-tag">Réservation</p>
+        <p>Remplissez le formulaire et nous vous confirmerons votre réservation rapidement. Pour les groupes de plus de 10 personnes, appelez-nous directement.</p>
+        <ul class="hours">
+          <li><span>Lundi</span><span>Fermé</span></li>
+          <li><span>Mardi – Vendredi</span><span>12h – 14h30 · 19h – 22h30</span></li>
+          <li><span>Samedi</span><span>12h – 15h · 19h – 23h</span></li>
+          <li><span>Dimanche</span><span>12h – 15h30</span></li>
+        </ul>
+      </div>
+      <form class="form reveal-right" id="reservationForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" name="tel" placeholder="06 12 34 56 78" required>
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+          <small class="error"></small>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="heure">Heure</label>
+            <input type="time" id="heure" name="heure" required>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="personnes">Personnes</label>
+            <select id="personnes" name="personnes" required>
+              <option value="">—</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10</option>
+            </select>
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Message (facultatif)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Allergies, occasion spéciale..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-full">Confirmer la réservation</button>
+        <p class="form-success" id="formSuccess"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-card reveal">
+        <div class="contact-icon">📍</div>
+        <h3>Adresse</h3>
+        <p>12 rue de l'Exemple<br>75000 Votre Ville</p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon">📞</div>
+        <h3>Téléphone</h3>
+        <p><a href="tel:+33100000000">01 00 00 00 00</a></p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon">✉️</div>
+        <h3>Email</h3>
+        <p><a href="mailto:contact@manuela-restaurant.fr">contact@manuela-restaurant.fr</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#accueil" class="logo">Manuela</a>
+      <p>&copy; <span id="year"></span> Restaurant Manuela — Tous droits réservés.<br><small>Photos : Wikimedia Commons, Unsplash et Pexels (licences libres)</small></p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

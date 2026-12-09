@@ -1,0 +1,21 @@
+# Secrets et configuration locale (ne jamais publier)
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+config.local.*
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Dépendances et builds
+node_modules/
+dist/
+*.log
